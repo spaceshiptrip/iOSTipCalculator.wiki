@@ -26,8 +26,8 @@ When enabling the “Block command line pushes that expose my email” feature, 
     * If you have multiple commits with your private e-mail address, see this answer.
 
 1. Now you can push the commit with the noreply e-mail address, and future commits will have the noreply e-mail address as well.
-```
-git push
-```
+    ```
+    git push
+    ```
 
-1. Once you configure Git, commits will use your alternate “noreply” email address, and any pushes that don’t will be rejected.
+Once you configure Git, commits will use your alternate “noreply” email address, and any pushes that don’t will be rejected.
