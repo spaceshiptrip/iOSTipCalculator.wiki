@@ -19,9 +19,10 @@ When enabling the “Block command line pushes that expose my email” feature, 
         git config user.email "{ID}+{username}@users.noreply.github.com"
         ```
 1. Reset the author information on your last commit:
-```
-git commit --amend --reset-author
-```
+    ```
+    git commit --amend --reset-author
+    ```
+
     * If you have multiple commits with your private e-mail address, see this answer.
 
 1. Now you can push the commit with the noreply e-mail address, and future commits will have the noreply e-mail address as well.
